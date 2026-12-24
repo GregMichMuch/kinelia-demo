@@ -77,7 +77,7 @@ CHANNELS = [
     dict(id="lumo.demo", name="Lumo Animation", group="Kids", logo="lumo",
          url="https://ireplay.tv/test/blender.m3u8",
          colors=("#7b2cbf", "#f7f1ff"), mark="LUMO"),
-    dict(id="meridian.demo", name="Meridian Discovery", group="Discovery", logo="meridian",
+    dict(id="meridian.demo", name="Meridian Docs", group="Documentary", logo="meridian",
          url="https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
          colors=("#0f4c5c", "#9ad1d4"), mark="MERIDIAN"),
     dict(id="vela.demo", name="Vela Maison", group="Lifestyle", logo="vela",

@@ -44,7 +44,7 @@ the works above, cropped and faded to black at the bottom (changes made for this
 license as the work they come from. The other film posters are original abstract designs made for this demo
 (`tools/make_artwork.py`): they contain no frame, logo or artwork from the films. Posters carry no text, because
 the app writes the title over them.
-Channel logos were created for this demo. Channel names (Orbis Ciné, Pixelia Kids, Lumo Animation, Meridian Discovery,
+Channel logos were created for this demo. Channel names (Orbis Ciné, Pixelia Kids, Lumo Animation, Meridian Docs,
 Vela Maison) and every programme of the TV guide are invented.
 
 Live demo channels use public test streams provided for player testing by their respective hosts
